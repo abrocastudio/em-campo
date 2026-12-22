@@ -1,0 +1,269 @@
+{
+  "date": "2026-12-22",
+  "tz": "America/Santiago",
+  "title": "O vermelho de Santiago",
+  "city": "Santiago, CL",
+  "verified": "2026-12-22",
+  "venues": {
+    "pre": {
+      "name": "Museo Chileno de Arte Precolombino",
+      "address": "Bandera 361, esquina Compañía, Santiago",
+      "hours": "Ter–dom 10h–18h · última entrada 17h15",
+      "price": "CLP 12.000 · turista estrangeiro",
+      "phone": "+56 2 2928 1500",
+      "mail": "informaciones@museoprecolombino.cl",
+      "ig": "museoprecolombino",
+      "site": "https://museo.precolombino.cl/general/legal/contacto/",
+      "sources": [
+        "https://museo.precolombino.cl/planifica-tu-visita-2/horario/",
+        "https://museo.precolombino.cl/planifica-tu-visita-2/venta-de-entradas/"
+      ]
+    },
+    "cub": {
+      "name": "Fundación Cultural de Providencia",
+      "address": "Av. Nueva Providencia 1995, Providencia",
+      "hours": "Ter–dom 10h–18h · Sala Mayor",
+      "price": "Grátis",
+      "phone": "+56 2 2924 8200",
+      "ig": "culturaprovidencia",
+      "site": "https://culturaprovidencia.cl/contacto/",
+      "sources": [
+        "https://culturaprovidencia.cl/2026/12/14/pixel-y-ruido-cubz-cristian-carvajal/"
+      ]
+    },
+    "dos": {
+      "name": "Dos Caracoles",
+      "address": "Av. Providencia 2216, Providencia",
+      "sources": [
+        "https://abismochile.cl/store/dos-caracoles/"
+      ],
+      "note": "Endereço da galeria confirmado por um lojista. Sem contato ou horário geral confirmado. Se estiver fechada, observa a fachada."
+    },
+    "gam": {
+      "name": "Centro Cultural Gabriela Mistral",
+      "address": "Av. Libertador Bernardo O’Higgins 227, Santiago",
+      "phone": "+56 2 2566 5500",
+      "mail": "info@gam.cl",
+      "ig": "centrogam",
+      "price": "Grátis nas duas mostras",
+      "site": "https://gam.cl/es/experiencia/centrogam/"
+    },
+    "bar": {
+      "name": "Barrio Lastarria",
+      "address": "José Victorino Lastarria con Villavicencio, Santiago"
+    },
+    "base": {
+      "name": "Estación La Moneda",
+      "address": "Metro La Moneda, Santiago, Chile",
+      "note": "Referência pública. O endereço da hospedagem é privado."
+    }
+  },
+  "l1": [
+    "La Moneda",
+    "Universidad de Chile",
+    "Santa Lucía",
+    "Universidad Católica",
+    "Baquedano",
+    "Salvador",
+    "Manuel Montt",
+    "Pedro de Valdivia",
+    "Los Leones"
+  ],
+  "l1Source": "https://redcct.cl/metro-scl/linea/l1",
+  "stops": [
+    {
+      "id": "ida",
+      "at": "13:30",
+      "end": "13:45",
+      "title": "Sair do Airbnb",
+      "kind": "A pé",
+      "venue": "pre",
+      "route": "Da região de La Moneda, segue até Bandera e sobe em direção a Compañía. Reserva cerca de 15 min até o museu.",
+      "brief": "Qual é a primeira letra pintada à mão que aparece pelo caminho?",
+      "tasks": [
+        "Levar câmera, bateria, cartão Bip! e água",
+        "Conferir mapa e roteiro sem rede"
+      ]
+    },
+    {
+      "id": "museu",
+      "at": "13:45",
+      "end": "15:00",
+      "title": "Arte Precolombino",
+      "kind": "História e grafismo",
+      "venue": "pre",
+      "route": "Entra pela Bandera 361. Começa por Chile antes de Chile. Depois, explora as salas abertas de América Precolombina en el Arte.",
+      "alert": "Sala Textil e Sala Surandina temporariamente fechadas, segundo o museu.",
+      "url": "https://museo.precolombino.cl/planifica-tu-visita-2/horario/",
+      "brief": "Escolhe uma peça. Desenha o intervalo entre dois motivos e anota povo, material e época antes de interpretar o padrão.",
+      "tasks": [
+        "Registrar a procedência de uma peça",
+        "Desenhar um ritmo de repetição"
+      ]
+    },
+    {
+      "id": "pausa",
+      "at": "15:00",
+      "end": "15:15",
+      "title": "Pausa pra comer",
+      "kind": "Centro",
+      "route": "Lanche rápido no caminho da estação Universidad de Chile. Se o almoço demorar, reduz o tempo na galeria das 17h.",
+      "brief": "O que a tipografia do cardápio diz sobre quem come aqui?",
+      "tasks": [
+        "Comer e reabastecer a água"
+      ]
+    },
+    {
+      "id": "leste",
+      "at": "15:15",
+      "end": "15:45",
+      "title": "Até Providencia",
+      "kind": "Metrô",
+      "line": [
+        1,
+        7
+      ],
+      "venue": "cub",
+      "route": "Vai até Universidad de Chile. Na saída de Pedro de Valdivia, procura a esquina de Nueva Providencia com Pedro de Valdivia.",
+      "brief": "Como a sinalização separa nome, linha e direção?",
+      "tasks": [
+        "Conferir o sentido Los Dominicos"
+      ]
+    },
+    {
+      "id": "pixel",
+      "at": "15:45",
+      "end": "16:50",
+      "title": "Pixel y Ruido",
+      "kind": "CUBZ · Cristián Carvajal",
+      "venue": "cub",
+      "route": "Sala Mayor. Mosaico cerâmico, colagem e cartazes rasgados. Mostra de 16/12/2026 a 14/03/2027.",
+      "url": "https://culturaprovidencia.cl/2026/12/14/pixel-y-ruido-cubz-cristian-carvajal/",
+      "brief": "Chega perto até perder a imagem. Dá passos pra trás. Em que ponto o ruído vira figura?",
+      "tasks": [
+        "Observar a mesma obra de três distâncias",
+        "Anotar uma ideia de textura para RGB"
+      ]
+    },
+    {
+      "id": "passo",
+      "at": "16:50",
+      "end": "17:00",
+      "title": "Pelas vitrines",
+      "kind": "A pé",
+      "venue": "dos",
+      "route": "Caminha em direção a Los Leones até a galeria na Av. Providencia 2216.",
+      "brief": "Encontra dois letreiros de épocas diferentes.",
+      "tasks": [
+        "Anotar uma combinação de letras"
+      ]
+    },
+    {
+      "id": "caracois",
+      "at": "17:00",
+      "end": "17:40",
+      "title": "Dos Caracoles",
+      "kind": "Arquitetura e rua",
+      "venue": "dos",
+      "route": "Procura as rampas, os corrimãos e as passarelas. Se houver atraso, encurta esta visita pra sair às 17h40.",
+      "brief": "Onde a linha de uma rampa reaparece na tipografia de uma loja?",
+      "tasks": [
+        "Enquadrar uma curva para Vão Livre",
+        "Guardar um detalhe de sinalização antiga"
+      ]
+    },
+    {
+      "id": "oeste",
+      "at": "17:40",
+      "end": "18:00",
+      "title": "A caminho do GAM",
+      "kind": "Metrô",
+      "line": [
+        8,
+        3
+      ],
+      "venue": "gam",
+      "route": "Caminha até Los Leones. Ao sair em Universidad Católica, segue para o GAM, na Alameda. Tempo justo, preserva a visita a Pepo se atrasar.",
+      "brief": "Qual cor da rua continua dentro da estação?",
+      "tasks": [
+        "Conferir o sentido San Pablo"
+      ]
+    },
+    {
+      "id": "vento",
+      "at": "18:00",
+      "end": "18:20",
+      "title": "Salvataje",
+      "kind": "GAM · Plaza Poniente",
+      "venue": "gam",
+      "hours": "Diariamente a partir das 9h · até 30/12/2026",
+      "route": "Plaza Poniente, acesso pela rua José Ramón Gutiérrez. Procura a instalação de polipropileno.",
+      "url": "https://gam.cl/es/que-hacer-en-gam/artesvisuales/exposicion-salvataje/",
+      "brief": "Mantém o quadro imóvel e deixa o vento fazer o movimento. Como a luz altera a superfície?",
+      "tasks": [
+        "Observar uma mudança de luz",
+        "Se permitido, gravar 8 segundos para estudar motion"
+      ]
+    },
+    {
+      "id": "pepo",
+      "at": "18:20",
+      "end": "19:30",
+      "title": "Pepo",
+      "kind": "GAM · História gráfica",
+      "venue": "gam",
+      "hours": "Diariamente 10h–20h · até 30/05/2027",
+      "route": "Pepo: antes y después de Condorito. Sala de Artes Visuales, edifício B, piso −1. Dá pra ir a pé dentro do GAM.",
+      "url": "https://gam.cl/es/que-hacer-en-gam/artesvisuales/pepo-antes-y-despues-de-condorito/",
+      "brief": "Se tu cobrisse o personagem, que traço, letra ou detalhe do cenário ainda deixaria a autoria reconhecível?",
+      "tasks": [
+        "Desenhar uma letra de memória",
+        "Anotar o que uma cena revela sobre o Chile de sua época"
+      ]
+    },
+    {
+      "id": "rua",
+      "at": "19:30",
+      "end": "20:30",
+      "title": "Lastarria",
+      "kind": "Fotografia de rua",
+      "venue": "bar",
+      "route": "Explora José Victorino Lastarria e Villavicencio. Fecha a caminhada voltando à estação Universidad Católica.",
+      "brief": "Em uma janela, tenta reunir uma coisa de dentro, uma da rua e uma que só aparece no reflexo.",
+      "tasks": [
+        "Escolher um enquadramento para Janelas",
+        "Completar a coleção de vermelhos"
+      ]
+    },
+    {
+      "id": "volta",
+      "at": "20:30",
+      "title": "Voltar a La Moneda",
+      "kind": "Metrô e caminhada",
+      "line": [
+        3,
+        0
+      ],
+      "venue": "base",
+      "route": "Depois da estação La Moneda, segue a pé até a hospedagem. 20h30 é a partida de volta.",
+      "brief": "Que detalhe de Santiago tu testaria amanhã numa peça da A Broca?",
+      "tasks": [
+        "Escolher uma imagem de capa",
+        "Salvar uma cópia do diário"
+      ]
+    }
+  ],
+  "red": [
+    "Fachada",
+    "Impresso",
+    "Objeto cotidiano",
+    "Superfície gasta",
+    "Reflexo"
+  ],
+  "projects": [
+    "A Broca",
+    "RGB",
+    "Vão Livre",
+    "Janelas"
+  ]
+}
